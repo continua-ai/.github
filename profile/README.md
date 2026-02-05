@@ -20,6 +20,5 @@
 We publish focused improvements to the tools we rely on, keeping changes opt-in and upstream‑friendly.
 
 ### Featured
-- **[pi-mono](https://github.com/continua-ai/pi-mono)** — Continua’s fork of pi with optional output‑only scrolling for dev ergonomics.
-- **[scrapy-playwright](https://github.com/continua-ai/scrapy-playwright)** — Playwright integration for Scrapy (fork).
-- **[forked_flutter_link_previewer](https://github.com/continua-ai/forked_flutter_link_previewer)** — Link preview extraction for chat apps (fork).
+- **[tinny-pi](https://github.com/continua-ai/tinny-pi)** — Continua’s fork of pi with ambitious UI changes for agent development.
+- **[pi-lab](https://github.com/continua-ai/pi-lab)** — Experiments and extensions for pi.
