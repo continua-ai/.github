@@ -20,5 +20,6 @@
 We publish focused improvements to the tools we rely on, keeping changes opt-in and upstream‑friendly.
 
 ### Featured
+- **[happy-paths](https://github.com/continua-ai/happy-paths)** — Trace-driven learning loop for agentic coding.
 - **[tinny-pi](https://github.com/continua-ai/tinny-pi)** — Continua’s fork of pi with ambitious UI changes for agent development.
 - **[pi-lab](https://github.com/continua-ai/pi-lab)** — Experiments and extensions for pi.
